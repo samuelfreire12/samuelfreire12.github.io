@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samuel Freire, data engineer</title>
+<meta name="description" content="Three live projects in data, integration and AI, with their code.">
+<link rel="canonical" href="https://samuelfreire12.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://samuelfreire12.github.io/">
+<meta property="og:title" content="Samuel Freire, data engineer">
+<meta property="og:description" content="Three live projects in data, integration and AI, with their code.">
+<meta property="og:image" content="https://samuelfreire12.github.io/images/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2312303b'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: "Schibsted Grotesk"; src: url("font.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+:root { color-scheme: light; --ink: #12303b; --quiet: #46606a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font: 1.125rem/1.55 "Schibsted Grotesk", system-ui, sans-serif; }
+h1, h2, p, ul { margin: 0; }
+h1, h2 { line-height: 1.05; letter-spacing: -0.025em; text-wrap: balance; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+a:hover { text-decoration-thickness: 4px; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-inline: clamp(20px, 5vw, 64px); }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 28px; }
+.top a { font-weight: 600; }
+.intro { padding-block: clamp(56px, 10vw, 128px) clamp(64px, 9vw, 112px); }
+.intro h1 { font-size: clamp(2.75rem, 8.2vw, 7rem); font-weight: 800; letter-spacing: -0.045em; line-height: 0.96; max-width: 11ch; }
+.intro p { max-width: 54ch; margin-top: 36px; font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.5; }
+
+.project { background: var(--band); color: var(--text); }
+.project .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 88px); align-items: center; padding-block: clamp(56px, 8vw, 112px); }
+.project h2 { font-size: clamp(2.25rem, 4.2vw, 3.5rem); font-weight: 800; }
+.project p { margin-top: 20px; max-width: 46ch; }
+.project .tools { font-size: 1rem; opacity: .82; }
+.links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 28px; padding: 0; list-style: none; font-weight: 600; color: var(--act); }
+.project img { display: block; width: 100%; height: auto; }
+.analytics { --band: #f0f5f1; --text: #14241d; --act: #0f5c43; }
+.sync { --band: #dfe5f1; --text: #171d38; --act: #2340c7; }
+.assistant { --band: #f8f7ff; --text: #231942; --act: #5a31c9; }
+
+.contact { background: var(--ink); color: #fff; }
+.contact .wrap { padding-block: clamp(56px, 8vw, 104px); }
+.contact h2 { font-size: clamp(2.25rem, 4.2vw, 3.5rem); font-weight: 800; }
+.contact .links { color: #fff; font-size: 1.25rem; }
+.contact p { margin-top: 48px; font-size: 1rem; color: #c3d2d8; max-width: 60ch; }
+
+@media (max-width: 860px) {
+  .project .wrap { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <strong>Samuel Freire</strong>
+  <a href="https://github.com/samuelfreire12">GitHub</a>
+</header>
+<main>
+  <section class="wrap intro">
+    <h1>Data work you can check</h1>
+    <p>I'm Samuel, a data engineer with three years of experience in PostgreSQL, Python, AWS and dbt. These three projects are live. Open them, try to break them, and read the code.</p>
+  </section>
+
+  <section class="project analytics">
+    <div class="wrap">
+      <div>
+        <h2>Loan Analytics</h2>
+        <p>Follows 500 loans from raw tables to a public API, and shows which states fall behind on payments. Tests confirm that no loan or dollar gets lost on the way.</p>
+        <p class="tools">Snowflake, dbt, PostgreSQL, FastAPI, GitHub Actions</p>
+        <ul class="links">
+          <li><a href="https://prestamos-api-0dfe.onrender.com">Open the demo</a></li>
+          <li><a href="https://github.com/samuelfreire12/prestamos-api">Read the code</a></li>
+          <li><a href="https://github.com/samuelfreire12/prestamos-api/blob/main/docs/snowflake-run.md">See it run on Snowflake</a></li>
+        </ul>
+      </div>
+      <img src="images/loan-analytics.webp" width="970" height="420" alt="Late loans by state, with one square per loan. Texas is highest at 10.4%, then Florida 8.0%, California 5.3%, Illinois 5.0% and New York 4.8%.">
+    </div>
+  </section>
+
+  <section class="project sync">
+    <div class="wrap">
+      <div>
+        <h2>Invoice Sync</h2>
+        <p>Receives invoices and saves each one in HubSpot once, even when it arrives twice or the CRM is down. Here the CRM fails two times and the invoice still gets there, 13 seconds later.</p>
+        <p class="tools">AWS Lambda, SQS, DynamoDB, Terraform, Python, HubSpot API</p>
+        <ul class="links">
+          <li><a href="https://ildtcazvoblxiadt33gamehte40huxgl.lambda-url.us-east-2.on.aws/">Open the demo</a></li>
+          <li><a href="https://github.com/samuelfreire12/invoice-sync">Read the code</a></li>
+          <li><a href="https://github.com/samuelfreire12/invoice-sync#what-can-go-wrong-and-what-happens">See what can go wrong</a></li>
+        </ul>
+      </div>
+      <picture>
+        <source media="(max-width: 560px)" srcset="images/invoice-sync-small.webp" width="528" height="390">
+        <img src="images/invoice-sync.webp" width="1006" height="502" loading="lazy" alt="An invoice and its timeline: received, two retries while the CRM is down, and saved in the CRM after 13 seconds.">
+      </picture>
+    </div>
+  </section>
+
+  <section class="project assistant">
+    <div class="wrap">
+      <div>
+        <h2>Loan Assistant</h2>
+        <p>Answers questions about the loans by writing SQL, and shows the query it ran. Here it was asked which state and loan term have the most delinquent loans, and it found a tie.</p>
+        <p>Each highlighted number leads to the place it came from. A set of 53 questions grades it, and the reports are public, including the ones with mistakes.</p>
+        <p class="tools">Python, OpenAI API, PostgreSQL, pgvector, FastAPI</p>
+        <ul class="links">
+          <li><a href="https://loan-assistant-kefi.onrender.com">Open the demo</a></li>
+          <li><a href="https://github.com/samuelfreire12/loan-assistant">Read the code</a></li>
+          <li><a href="https://github.com/samuelfreire12/loan-assistant#what-the-evaluation-taught">See what the tests taught</a></li>
+        </ul>
+      </div>
+      <img src="images/loan-assistant.webp" width="1052" height="1112" loading="lazy" alt="The assistant answers that New York at 6 months and Texas at 12 months tie with 4 delinquent loans each, and shows its SQL query and the rows it returned.">
+    </div>
+  </section>
+</main>
+<footer class="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <ul class="links">
+      <li><a href="https://github.com/samuelfreire12">GitHub</a></li>
+    </ul>
+    <p>All the data is synthetic. Loan Analytics and Loan Assistant run on a free plan and can take a minute to wake up.</p>
+  </div>
+</footer>
+</body>
+</html>
