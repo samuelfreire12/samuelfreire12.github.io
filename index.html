@@ -28,7 +28,7 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-r
 .wrap { max-width: 1240px; margin: 0 auto; padding-inline: clamp(20px, 5vw, 64px); }
 
 .top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 28px; }
-.top a { font-weight: 600; }
+.top nav { display: flex; gap: 24px; font-weight: 600; }
 .intro { padding-block: clamp(56px, 10vw, 128px) clamp(64px, 9vw, 112px); }
 .intro h1 { font-size: clamp(2.75rem, 8.2vw, 7rem); font-weight: 800; letter-spacing: -0.045em; line-height: 0.96; max-width: 11ch; }
 .intro p { max-width: 54ch; margin-top: 36px; font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.5; }
@@ -58,7 +58,11 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-r
 <body>
 <header class="wrap top">
   <strong>Samuel Freire</strong>
-  <a href="https://github.com/samuelfreire12">GitHub</a>
+  <nav aria-label="Contact">
+    <a href="mailto:sjft1234@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/samuel-josue-freire-tarazona-066097289/">LinkedIn</a>
+    <a href="https://github.com/samuelfreire12">GitHub</a>
+  </nav>
 </header>
 <main>
   <section class="wrap intro">
@@ -122,6 +126,8 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-r
   <div class="wrap">
     <h2>Get in touch</h2>
     <ul class="links">
+      <li><a href="mailto:sjft1234@gmail.com">sjft1234@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/samuel-josue-freire-tarazona-066097289/">LinkedIn</a></li>
       <li><a href="https://github.com/samuelfreire12">GitHub</a></li>
     </ul>
     <p>All the data is synthetic. Loan Analytics and Loan Assistant run on a free plan and can take a minute to wake up.</p>
